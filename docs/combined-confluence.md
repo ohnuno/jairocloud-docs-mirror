@@ -1,8 +1,8 @@
 ---
 title: "JAIROクラウド ドキュメント (Confluence)"
 source: "nii-auth.atlassian.net/wiki/spaces/JAIROCloudWEKO3"
-last_updated: "2026-12-02T15:22:50+00:00"
-total_pages: 43
+last_updated: "2026-12-03T20:02:05+00:00"
+total_pages: 44
 total_announces: 6
 ---
 # JAIROクラウド ドキュメント (Confluence)
@@ -3124,6 +3124,35 @@ _Source: <https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/pages/243466241/
 _階層: JAIRO Cloud（WEKO3）サポート / JAIRO Cloud事務局からのお知らせ_
 JAIRO Cloud事務局より一斉送信したお知らせを中心に転記します。
 個別連絡は転記の対象外です。
+**（終了しました）JAIRO Cloud緊急アップデート（v2.0.6）：全機能の再開**
+2026-12-03 16:57頃
+```
+JAIRO Cloud利用機関各位
+平素より大変お世話になっております。
+JAIRO Cloud事務局です。
+標記の件につきまして、以下の通りJAIRO Cloudアップデートが完了しました。
+　2026年12月3日（木）16:30
+以降は通常通りにご利用いただけます。
+アップデート内容については、以下のリリースノートをご確認ください。
+ｖ2.0.5リリースノートは後日公開いたします。
+　JAIRO Cloud（WEKO3）サポート > リリースノート > 2026-12-3(v2.0.6)
+　https://nii-auth.atlassian.net/wiki/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6
+　※以下の操作については、メンテナンス後に再認証が必要になります。
+　　詳しくはリリースノート「2026-12-3(v2.0.6)」をご確認ください。
+　　・JAIRO Cloud × GakuNin RDM連携（GJ連携）によるアイテム登録
+　　・OA Assist連携によるアイテム登録
+本アップデートにつきましては、予定時間内に終了せず申し訳ございませんでした。
+どうぞよろしくお願いいたします。
+※関連アナウンス
+・2026年11月13日付JAIRO Cloud緊急アップデート（v2.0.5）：閲覧機能の再開【第四報】JAIRO Cloud緊急メンテナンスのお知らせ（2026年10月28日（水）15:00～継続中）
+・2026年11月4日付【中間報告（第三報）】JAIRO Cloud緊急メンテナンスのお知らせ（2026年10月28日（水） 15:00 ～継続中）
+・2026年10月30日付【中間報告（第二報）】JAIRO Cloud緊急メンテナンスのお知らせ（2026年10月28日（水） 15:00 ～継続中）
+・2026年10月28日付【2026年10月28日（水）15:00 ～】JAIRO Cloud緊急メンテナンスのお知らせ
+　https://nii-auth.atlassian.net/wiki/spaces/JAIROCloudWEKO3/pages/243466241/2026-10-26
+```
+**JAIRO Cloud緊急アップデート（v2.0.6）：全機能の再開【最終報告（第五報）】JAIRO Cloud緊急メンテナンスのお知らせ（2026年10月28日（水）15:00～）**
+2026-12-02 9:50頃
+JAIRO Cloud利用機関宛てに機密性2情報のご連絡を差し上げました。
 **（終了しました）JAIRO Cloud緊急アップデート（v2.0.5）：閲覧機能の再開**
 2026-11-16 15:26頃
 ```
@@ -5727,6 +5756,72 @@ JAIRO Cloudでは、これまでの不具合等の発生や調査遅延の状況
 
 ---
 
+# 2026-12-03(v2.0.6)
+_Source: <https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6>_
+_階層: JAIRO Cloud（WEKO3）サポート / リリースノート_
+# 主な機能追加
+- なし
+# 主な機能修正
+- 10月28日の緊急対応で停止し、v2.0.5で閲覧機能のみ再開していたサービスを完全復旧させるためのセキュリティ対策および機能制限の解除をしました。
+**最新の課題リスト：**
+- [![](https://nii-auth.atlassian.net/wiki/download/thumbnails/257163265/JC_WEKO3_ISSUES_20260902.xlsx?version=1&modificationDate=1796283292221&cacheVersion=1&api=v2&viewType=fileMacro)](/wiki/download/attachments/257163265/JC_WEKO3_ISSUES_20260902.xlsx?version=1&modificationDate=1796283292221&cacheVersion=1&api=v2) （更新なし）
+# 補足
+**1）2026年10月28日15:00からの緊急メンテナンスについて**
+JAIRO Cloudにおいて任意のアイテムの情報が改ざんされうるという障害について、被害の拡大防止と調査のため、2026年10月28日 15:00よりシステムメンテナンスを実施しておりました。
+この度、復旧の最終段階として、緊急アップデートを行い、JAIRO Cloudの全機能を再開いたしました。
+ご利用の皆様にはご迷惑をおかけし、誠に申し訳ございません。
+- 参考
+  - JPCOARニュース
+    - [JAIRO Cloudのシステムメンテナンスについて](https://jpcoar.org/news/5961/) （外部サイト）
+    - [JAIRO Cloudのシステムメンテナンスについて（第二報）](https://jpcoar.org/news/5984/) （外部サイト）
+    - [JAIRO Cloudのシステムメンテナンスについて（第三報・閲覧機能の再開）](https://jpcoar.org/news/6057/) （外部サイト）
+    - [JAIRO Cloudのシステムメンテナンスについて（最終報）](https://jpcoar.org/news/6145/) （外部サイト）
+**2）JAIRO Cloud × GakuNin RDM連携（GJ連携）利用時の再認証**
+JAIRO Cloud × GakuNin RDM連携（GJ連携）機能について、本アップデート以前に連携設定を行っていた場合は、本アップデート後に初めてJAIRO Cloudへファイルをエクスポートする際、「401 Client Error」となることがあります。
+![releasenote_v2_0_6_401_Client_error.png](https://nii-auth.atlassian.net/wiki/download/thumbnails/257163265/releasenote_v2_0_6_401_Client_error.png?version=1&modificationDate=1796283291188&cacheVersion=1&api=v2&width=401&height=175)
+その場合は、以下の手順を参考に再認証を行ってから、再度ファイルのエクスポートをお試しください。
+※本アップデート以降、新たに設定を始める場合は、「[GakuNin RDM×JAIRO Cloud連携を利用した場合の操作](https://rcosdp.github.io/weko/guide/manual/GJIntegration.html)」にしたがって設定を行ってください。
+**＜手順＞**
+1. 「[GakuNin RDM×JAIRO Cloud連携を利用した場合の操作](https://rcosdp.github.io/weko/guide/manual/GJIntegration.html)」における「[JAIRO Cloud連携機能の有効化](https://rcosdp.github.io/weko/guide/manual/GJIntegration.html#jairo-cloud%E9%80%A3%E6%90%BA%E6%A9%9F%E8%83%BD%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96)」を実施したユーザーで、GakuNin RDMにログインします。
+2. ヘッダーメニュー右端のユーザー名からプルダウンメニューを表示し、［設定］をクリックします。
+3. 画面左側のメニューから［アドオンアカウント構成］をクリックします。
+4. ［JAIRO Cloud］アドオンが既に設定済みであることを確認します。
+   - ※設定済みの場合は、［アカウントを切断］が表示されます。
+   - ※［アカウントを切断］が表示されない場合は、「[GakuNin RDM×JAIRO Cloud連携を利用した場合の操作](https://rcosdp.github.io/weko/guide/manual/GJIntegration.html)」にしたがって設定をお願いします。
+5. 1. ［JAIRO Cloud］アドオンの、［アカウントの接続または再認証］をクリックします。
+6. ［JAIRO Cloudアカウントに接続］画面で、接続したい機関リポジトリを選択し、［接続］をクリックします。
+7. JAIRO Cloudにログインします。
+   - ※JAIRO Cloudへのログイン後、［Invalid authorization request］と表示される場合があります。その場合は［Get me out of here!］ボタンをクリックしてから、再度5.、6.の操作をしてください。
+     ![image-20261130-125429.png](https://nii-auth.atlassian.net/wiki/download/thumbnails/257163265/image-20261130-125429.png?version=1&modificationDate=1796283291581&cacheVersion=1&api=v2&width=553&height=231)
+8. ［Authorize application］画面が表示されたら、画面下部の［Authorize application］ボタンをクリックします。
+   ![image-20261130-125419.png](https://nii-auth.atlassian.net/wiki/download/thumbnails/257163265/image-20261130-125419.png?version=1&modificationDate=1796283291581&cacheVersion=1&api=v2&width=553&height=500)
+- 参考
+  - [JAIRO Cloud登録ガイド > GakuNin RDM×JAIRO Cloud連携を利用した場合の操作 > JAIRO Cloud連携機能の有効化](https://rcosdp.github.io/weko/guide/manual/GJIntegration.html#jairo-cloud%E9%80%A3%E6%90%BA%E6%A9%9F%E8%83%BD%E3%81%AE%E6%9C%89%E5%8A%B9%E5%8C%96)（外部サイト）
+  - [GakuNin RDM サポートポータル > ユーザーマニュアル > アドオンアカウント構成](https://support.rdm.nii.ac.jp/usermanual/Setting-03/)（外部サイト）
+**3）OA Assist連携利用時の再認証**
+OA Assist連携機能について、本アップデート以前に連携設定を行っていた場合は、本アップデート後に初めてJAIRO Cloudへアイテムを送信する際、「有効なSWORD認証情報が設定されていません。」というエラーが出ることがあります。
+![releasenote_v2_0_6_sword_error.png](https://nii-auth.atlassian.net/wiki/download/thumbnails/257163265/releasenote_v2_0_6_sword_error.png?version=1&modificationDate=1796283291188&cacheVersion=1&api=v2&width=459&height=101)
+その場合は、以下の手順を参考に再認証を行ってから、再度アイテム送信をお試しください。
+※本アップデート以降、新たに設定を始める場合は、「[OA Assistを利用した場合の操作](https://rcosdp.github.io/weko/guide/manual/OAAssist.html)」にしたがって設定を行ってください。
+**＜手順＞**
+1. OA Assistにログインします。
+2. 「[OA Assistを利用した場合の操作](https://rcosdp.github.io/weko/guide/manual/OAAssist.html)」における「[アプリケーション設定](https://rcosdp.github.io/weko/guide/manual/OAAssist.html#%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A) > 3. OA Assistへの登録」を参考に、機関設定画面を開きます。
+3. ［JAIRO Cloud（SWORD）設定］欄の、［JAIRO Cloud URL］、［クライアントID］、［シークレットキー］が既に設定済みであることを確認します。
+   - ※設定済みでない場合は、「[OA Assistを利用した場合の操作](https://rcosdp.github.io/weko/guide/manual/OAAssist.html)」にしたがって設定をお願いします。
+4. ［認証］ボタンをクリックします。
+5. JAIRO Cloudにログインします。
+   - ※JAIRO Cloudへのログイン後、［Invalid authorization request］と表示される場合があります。その場合は［Get me out of here!］ボタンをクリックしてから、再度4.の操作をしてください。
+     ![image-20261130-125429.png](https://nii-auth.atlassian.net/wiki/download/thumbnails/257163265/image-20261130-125429.png?version=1&modificationDate=1796283291581&cacheVersion=1&api=v2&width=553&height=231)
+6. ［Authorize application］画面が表示されたら、画面下部の［Authorize application］ボタンをクリックします。
+   ![image-20261130-130713.png](https://nii-auth.atlassian.net/wiki/download/thumbnails/257163265/image-20261130-130713.png?version=1&modificationDate=1796283291188&cacheVersion=1&api=v2&width=736&height=565)
+7. 認証成功画面が表示されます。
+8. 再度、OA Assistの機関設定画面を表示します。
+9. ［送信先インデックス］欄を確認し、未設定の場合、論文を登録するJAIRO Cloudのインデックスを選択し、［選択］ボタンをクリックします。
+- 参考
+  - [JAIRO Cloud登録ガイド > OA Assistを利用した場合の操作 > アプリケーション設定](https://rcosdp.github.io/weko/guide/manual/OAAssist.html#%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E8%A8%AD%E5%AE%9A) > 3. OA Assistへの登録（外部サイト）
+
+---
+
 # リリースノート
 _Source: <https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/pages/43550742>_
 _階層: JAIRO Cloud（WEKO3）サポート_
@@ -6311,6 +6406,7 @@ JAIRO Cloud（WEKO3）の障害報告・質問等につきましては、「[JAI
   - [試験的機能](/wiki/spaces/JAIROCloudWEKO3/pages/43549239)
   - [用語集](/wiki/spaces/JAIROCloudWEKO3/pages/43548737)
 - [リリースノート](/wiki/spaces/JAIROCloudWEKO3/pages/43550742)
+  - [2026-12-03(v2.0.6)](/wiki/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6)
   - [2026-09-02(v2.0.4)](/wiki/spaces/JAIROCloudWEKO3/pages/217284609/2026-09-02+v2.0.4)
   - [2026-07-29(v2.0.3)](/wiki/spaces/JAIROCloudWEKO3/pages/198606849/2026-07-29+v2.0.3)
   - [2026-05-07(v2.0.2)](/wiki/spaces/JAIROCloudWEKO3/pages/150667265/2026-05-07+v2.0.2)
@@ -6339,14 +6435,14 @@ JAIRO Cloud（WEKO3）の障害報告・質問等につきましては、「[JAI
   - [2026-10-26 ～](/wiki/spaces/JAIROCloudWEKO3/pages/243466241/2026-10-26)
   - [2025-03-05 ～ 2026-10-22](/wiki/spaces/JAIROCloudWEKO3/pages/43553760/2025-03-05+2026-10-22)
 **最近の更新**
+- [2026-12-03(v2.0.6)](/wiki/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6 "JAIROCloud_WEKO3")
+  昨日の 午後 6:41 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 - [2026-10-26 ～](/wiki/spaces/JAIROCloudWEKO3/pages/243466241/2026-10-26 "JAIROCloud_WEKO3")
-  2026/11/16 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
-- [JAIRO Cloud（WEKO3）サポート](/wiki/spaces/JAIROCloudWEKO3/overview "JAIROCloud_WEKO3")
-  2026/11/12 • 投稿者 : [杉山美紀](/wiki/display/~712020%3Acd8dc97f-d5da-471b-8fff-11ce574a0d28)
-- [2025-03-05 ～ 2026-10-22](/wiki/spaces/JAIROCloudWEKO3/pages/43553760/2025-03-05+2026-10-22 "JAIROCloud_WEKO3")
-  2026/10/28 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
-[表示数を増やす](/wiki/plugins/recently-updated/changes.action?theme=concise&pageSize=3&startIndex=3&searchToken=1&spaceKeys=JAIROCloudWEKO3&contentType=-mail,page,whiteboard,database,slide,embed,comment,blogpost,attachment,userinfo,spacedesc,personalspacedesc,space,draft,folder,custom&cursor=_t_WzE3OTMxNTMzMzkwMDAsIlx0NDM1NTM3NjAgSmBKXU8%2FNGZROVkoLDNhJlFKWlxcIGNwIl0%3D_h_W10%3D)
-![お待ちください](/wiki/s/-1118064645/6452/5af075fe9744052bbdd60b8865ae6319861c58c9/_/images/icons/wait.gif)
+  昨日の 午後 5:17 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
+- [JC\_WEKO3\_ISSUES\_20251005.xlsx](/wiki/pages/viewpageattachments.action?pageId=257163265&preview=%2F257163265%2F257163351%2FJC_WEKO3_ISSUES_20251005.xlsx)
+  昨日の 午後 4:34 • ファイル添付者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
+[表示数を増やす](/wiki/plugins/recently-updated/changes.action?theme=concise&pageSize=3&startIndex=3&searchToken=1&spaceKeys=JAIROCloudWEKO3&contentType=-mail,page,whiteboard,database,slide,embed,comment,blogpost,attachment,userinfo,spacedesc,personalspacedesc,space,draft,folder,custom&cursor=_t_WzE3OTYyODMyOTIwMDAsIlx0MjU3MTYzMzUxIEpgSl1PPzRmUTlZKCwzYSZRSlpcXCBjYSJd_h_W10%3D)
+![お待ちください](/wiki/s/-890378229/6452/4bd35f653fd9da95126d9da692aa9043f8f6a512/_/images/icons/wait.gif)
 **スペース内検索**
 
 ---
