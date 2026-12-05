@@ -1,6 +1,6 @@
 # JAIROクラウド ドキュメント アーカイブ
 
-_最終更新: 2026-12-03T20:02:05+00:00_
+_最終更新: 2026-12-05T01:28:44+00:00_
 
 このページは自動生成されています。各ページはオリジナルソースのスナップショットです。
 
@@ -9,7 +9,7 @@ _最終更新: 2026-12-03T20:02:05+00:00_
 NotebookLM には以下のファイルを「テキスト」または「ウェブサイト」ソースとして登録してください。
 （リンク一覧ページではなく、全ページ内容を1ファイルに結合したものです）
 
-- [combined-confluence.md](combined-confluence.md) — confluence 全文結合 (724 KB)
+- [combined-confluence.md](combined-confluence.md) — confluence 全文結合 (723 KB)
 - [combined-jpcoar.md](combined-jpcoar.md) — jpcoar 全文結合 (350 KB)
 
 ---
