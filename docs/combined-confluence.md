@@ -1,7 +1,7 @@
 ---
 title: "JAIROクラウド ドキュメント (Confluence)"
 source: "nii-auth.atlassian.net/wiki/spaces/JAIROCloudWEKO3"
-last_updated: "2026-12-07T00:49:31+00:00"
+last_updated: "2026-12-08T06:19:33+00:00"
 total_pages: 44
 total_announces: 6
 ---
@@ -3124,6 +3124,20 @@ _Source: <https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/pages/243466241/
 _階層: JAIRO Cloud（WEKO3）サポート / JAIRO Cloud事務局からのお知らせ_
 JAIRO Cloud事務局より一斉送信したお知らせを中心に転記します。
 個別連絡は転記の対象外です。
+**【JAIRO Cloud】年末年始の窓口業務の休止について（2026/12/29-2027/1/3）**
+2026-12-07 11:46頃
+```
+JAIRO Cloud利用機関
+ご担当者 様
+年末年始に伴い、JAIRO Cloudの申請・問い合わせ窓口
+（JPCOAR JAIRO Cloud Community ML、定型的障害専用
+フォームを含む）の対応を以下のとおり休止いたします。
+・窓口休止期間：2026年12月29日（火）～2027年 1月3日（日）
+休止前の対応は、12月28日（月）17時まで、
+対応の再開は、1月4日（月）9時から、とさせていただきます。
+また、JAIRO Cloudのサービス自体は上記期間中も停止いたしません。
+どうぞよろしくお願いいたします。
+```
 **（終了しました）JAIRO Cloud緊急アップデート（v2.0.6）：全機能の再開**
 2026-12-03 16:57頃
 ```
@@ -6435,14 +6449,14 @@ JAIRO Cloud（WEKO3）の障害報告・質問等につきましては、「[JAI
   - [2026-10-26 ～](/wiki/spaces/JAIROCloudWEKO3/pages/243466241/2026-10-26)
   - [2025-03-05 ～ 2026-10-22](/wiki/spaces/JAIROCloudWEKO3/pages/43553760/2025-03-05+2026-10-22)
 **最近の更新**
-- [2026-12-03(v2.0.6)](/wiki/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6 "JAIROCloud_WEKO3")
-  2026/12/03 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 - [2026-10-26 ～](/wiki/spaces/JAIROCloudWEKO3/pages/243466241/2026-10-26 "JAIROCloud_WEKO3")
+  昨日の 午後 1:16 • 投稿者 : [hmasuyama](/wiki/display/~5b359923dab53b667c4df917)
+- [2026-12-03(v2.0.6)](/wiki/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6 "JAIROCloud_WEKO3")
   2026/12/03 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 - [JC\_WEKO3\_ISSUES\_20251005.xlsx](/wiki/pages/viewpageattachments.action?pageId=257163265&preview=%2F257163265%2F257163351%2FJC_WEKO3_ISSUES_20251005.xlsx)
   2026/12/03 • ファイル添付者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 [表示数を増やす](/wiki/plugins/recently-updated/changes.action?theme=concise&pageSize=3&startIndex=3&searchToken=1&spaceKeys=JAIROCloudWEKO3&contentType=-mail,page,whiteboard,database,slide,embed,comment,blogpost,attachment,userinfo,spacedesc,personalspacedesc,space,draft,folder,custom&cursor=_t_WzE3OTYyODMyOTIwMDAsIlx0MjU3MTYzMzUxIEpgSl1PPzRmUTlZKCwzYSZRSlpcXCBjYSJd_h_W10%3D)
-![お待ちください](/wiki/s/141907859/6452/a8cf2ad854bb18f682631c8c22673f7f31bfeceb/_/images/icons/wait.gif)
+![お待ちください](/wiki/s/-630321133/6452/ac91015f4f8ff14d577d48473626dea625472800/_/images/icons/wait.gif)
 **スペース内検索**
 
 ---
