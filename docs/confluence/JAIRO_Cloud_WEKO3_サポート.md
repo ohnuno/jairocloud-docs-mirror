@@ -2,7 +2,7 @@
 title: JAIRO Cloud（WEKO3）サポート
 source: confluence
 source_url: "https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/overview"
-fetched_at: "2026-12-08T06:19:32+00:00"
+fetched_at: "2026-12-09T03:58:42+00:00"
 ancestors:
 via: rest_api
 ---
@@ -166,7 +166,7 @@ JAIRO Cloud（WEKO3）の障害報告・質問等につきましては、「[JAI
 ## 最近の更新
 - [2026-10-26 ～](/wiki/spaces/JAIROCloudWEKO3/pages/243466241/2026-10-26 "JAIROCloud_WEKO3")
 
-  昨日の 午後 1:16 • 投稿者 : [hmasuyama](/wiki/display/~5b359923dab53b667c4df917)
+  2026/12/07 • 投稿者 : [hmasuyama](/wiki/display/~5b359923dab53b667c4df917)
 - [2026-12-03(v2.0.6)](/wiki/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6 "JAIROCloud_WEKO3")
 
   2026/12/03 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
@@ -175,6 +175,6 @@ JAIRO Cloud（WEKO3）の障害報告・質問等につきましては、「[JAI
   2026/12/03 • ファイル添付者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 
 [表示数を増やす](/wiki/plugins/recently-updated/changes.action?theme=concise&pageSize=3&startIndex=3&searchToken=1&spaceKeys=JAIROCloudWEKO3&contentType=-mail,page,whiteboard,database,slide,embed,comment,blogpost,attachment,userinfo,spacedesc,personalspacedesc,space,draft,folder,custom&cursor=_t_WzE3OTYyODMyOTIwMDAsIlx0MjU3MTYzMzUxIEpgSl1PPzRmUTlZKCwzYSZRSlpcXCBjYSJd_h_W10%3D)
-![お待ちください](/wiki/s/-630321133/6452/ac91015f4f8ff14d577d48473626dea625472800/_/images/icons/wait.gif)
+![お待ちください](/wiki/s/1746802027/6452/a3232044183dea2a945bbfea09e60c9024a414e8/_/images/icons/wait.gif)
 
 ###### スペース内検索
