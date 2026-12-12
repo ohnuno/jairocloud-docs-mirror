@@ -2,7 +2,7 @@
 title: 2021-03-08 JAIRO Cloud先行移行 制限事項
 source: confluence
 source_url: "https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/pages/43548755/2021-03-08+JAIRO+Cloud"
-fetched_at: "2026-12-11T09:31:40+00:00"
+fetched_at: "2026-12-12T09:59:23+00:00"
 ancestors:
   - JAIRO Cloud（WEKO3）サポート
   - リリースノート
