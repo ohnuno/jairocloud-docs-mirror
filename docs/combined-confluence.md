@@ -1,7 +1,7 @@
 ---
 title: "JAIROクラウド ドキュメント (Confluence)"
 source: "nii-auth.atlassian.net/wiki/spaces/JAIROCloudWEKO3"
-last_updated: "2026-12-17T00:41:59+00:00"
+last_updated: "2026-12-17T22:38:11+00:00"
 total_pages: 44
 total_announces: 6
 ---
@@ -3124,6 +3124,31 @@ _Source: <https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/pages/243466241/
 _階層: JAIRO Cloud（WEKO3）サポート / JAIRO Cloud事務局からのお知らせ_
 JAIRO Cloud事務局より一斉送信したお知らせを中心に転記します。
 個別連絡は転記の対象外です。
+**【JAIRO Cloud】サーバ証明書更新完了のご連絡（12/19の証明書失効対応）**
+2026-12-17 17:29頃
+```
+JAIRO Cloud利用機関 各位
+平素より大変お世話になっております。
+JAIRO Cloud事務局です。
+セコムトラストシステムズ株式会社が発行するサーバ証明書の一部において、
+証明書のシリアル番号生成処理に不備があることが判明し、該当する証明書は
+2026年12月19日（土）に失効する予定です。
+本件につきまして、JAIRO Cloudの該当するサーバ証明書（※）の更新が
+本日2026年12月17日（木）に完了いたしましたのでご報告申し上げます。
+ついては、2026年12月19日（土）以降も通常通りご利用いただけます。
+　
+※
+・NIIドメイン（https://○○○.repo.nii.ac.jp）をご利用の利用機関のもの
+・独自ドメインをご利用の利用機関のうち、個別にご連絡を差し上げた利用機関のもの
+どうぞよろしくお願いいたします。
+（参考）
+・セコムトラストシステムズ株式会社
+　SSL/TLSサーバー証明書の一部におけるシリアル番号生成の不備と失効・切り替えのお願い
+　https://www.secomtrust.net/topics/2026/901277bb7b46884c55d60beaa938d94934c55b5a/
+・UPKI電子証明書サービス
+　【重要】証明書の失効と再発行のお願い（シリアル番号生成の不備について）
+　https://certs.nii.ac.jp/news/20261212
+```
 **【2026/12/21(月)】JAIRO Cloudメンテナンスのお知らせ**
 2026-12-15 15:47頃
 ```
@@ -6472,13 +6497,13 @@ JAIRO Cloud（WEKO3）の障害報告・質問等につきましては、「[JAI
   - [2025-03-05 ～ 2026-10-22](/wiki/spaces/JAIROCloudWEKO3/pages/43553760/2025-03-05+2026-10-22)
 **最近の更新**
 - [2026-10-26 ～](/wiki/spaces/JAIROCloudWEKO3/pages/243466241/2026-10-26 "JAIROCloud_WEKO3")
-  2026/12/15 • 投稿者 : [hmasuyama](/wiki/display/~5b359923dab53b667c4df917)
+  昨日の 午後 5:38 • 投稿者 : [杉山美紀](/wiki/display/~712020%3Acd8dc97f-d5da-471b-8fff-11ce574a0d28)
 - [2026-12-03(v2.0.6)](/wiki/spaces/JAIROCloudWEKO3/pages/257163265/2026-12-03+v2.0.6 "JAIROCloud_WEKO3")
   2026/12/03 • 投稿者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 - [JC\_WEKO3\_ISSUES\_20251005.xlsx](/wiki/pages/viewpageattachments.action?pageId=257163265&preview=%2F257163265%2F257163351%2FJC_WEKO3_ISSUES_20251005.xlsx)
   2026/12/03 • ファイル添付者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 [表示数を増やす](/wiki/plugins/recently-updated/changes.action?theme=concise&pageSize=3&startIndex=3&searchToken=1&spaceKeys=JAIROCloudWEKO3&contentType=-mail,page,whiteboard,database,slide,embed,comment,blogpost,attachment,userinfo,spacedesc,personalspacedesc,space,draft,folder,custom&cursor=_t_WzE3OTYyODMyOTIwMDAsIlx0MjU3MTYzMzUxIEpgSl1PPzRmUTlZKCwzYSZRSlpcXCBjYSJd_h_W10%3D)
-![お待ちください](/wiki/s/-1623144350/6452/ae0cf36343ae193c12dd33cf3c1599a1618897fc/_/images/icons/wait.gif)
+![お待ちください](/wiki/s/-272796571/6452/3e63f1740d85e216f171b856a88bed4df1e1d660/_/images/icons/wait.gif)
 **スペース内検索**
 
 ---
