@@ -2,7 +2,7 @@
 title: JAIRO Cloud（WEKO3）サポート
 source: confluence
 source_url: "https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/overview"
-fetched_at: "2026-12-18T22:34:20+00:00"
+fetched_at: "2026-12-19T21:48:48+00:00"
 ancestors:
 via: rest_api
 ---
@@ -175,6 +175,6 @@ JAIRO Cloud（WEKO3）の障害報告・質問等につきましては、「[JAI
   2026/12/03 • ファイル添付者 : [三村 千明](/wiki/display/~712020%3A2e2121d6-2e46-4c8b-a807-8c1a2e192bfe)
 
 [表示数を増やす](/wiki/plugins/recently-updated/changes.action?theme=concise&pageSize=3&startIndex=3&searchToken=1&spaceKeys=JAIROCloudWEKO3&contentType=-mail,page,whiteboard,database,slide,embed,comment,blogpost,attachment,userinfo,spacedesc,personalspacedesc,space,draft,folder,custom&cursor=_t_WzE3OTYyODMyOTIwMDAsIlx0MjU3MTYzMzUxIEpgSl1PPzRmUTlZKCwzYSZRSlpcXCBjYSJd_h_W10%3D)
-![お待ちください](/wiki/s/2021113789/6452/edbd0ed7e207425ee2ec3919b883fc319f790e1c/_/images/icons/wait.gif)
+![お待ちください](/wiki/s/702884309/6452/6db65ccccb6ae8d83165d4c0eeb9a47461baea4f/_/images/icons/wait.gif)
 
 ###### スペース内検索
