@@ -2,7 +2,7 @@
 title: JAIRO Cloud事務局からのお知らせ
 source: confluence
 source_url: "https://nii-auth.atlassian.net/spaces/JAIROCloudWEKO3/pages/242876463/JAIRO+Cloud"
-fetched_at: "2026-12-10T07:59:52+00:00"
+fetched_at: "2026-12-22T23:38:08+00:00"
 ancestors:
   - JAIRO Cloud（WEKO3）サポート
 via: rest_api
