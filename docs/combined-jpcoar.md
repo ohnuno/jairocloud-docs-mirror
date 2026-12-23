@@ -1,7 +1,7 @@
 ---
 title: "JAIROクラウド ドキュメント (JPCOAR)"
 source: "jpcoar.org/support/jairo-cloud/manual/"
-last_updated: "2026-12-22T23:38:08+00:00"
+last_updated: "2026-12-23T23:37:31+00:00"
 total_pages: 14
 total_announces: 0
 ---
