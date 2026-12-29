@@ -1,7 +1,7 @@
 ---
 title: "JAIROクラウド ドキュメント (Confluence)"
 source: "nii-auth.atlassian.net/wiki/spaces/JAIROCloudWEKO3"
-last_updated: "2026-12-27T22:44:18+00:00"
+last_updated: "2026-12-29T02:08:06+00:00"
 total_pages: 44
 total_announces: 6
 ---
